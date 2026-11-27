@@ -1,0 +1,64 @@
+{
+  "id": "2026-11-28-tarifa-p1",
+  "series": "La regla del jefe",
+  "part": 1,
+  "parts": 2,
+  "theme": "noche",
+  "card": {
+    "community": "r/MaliciousCompliance",
+    "title": "Mi jefe exigió \"la tarifa más baja posible\". Así que se la di.",
+    "meta": "+4 mil votos · historia real"
+  },
+  "lines": [
+    "Un jefe obligó a toda la oficina a viajar con la tarifa más baja posible… hasta que le tocó viajar a él.",
+    {
+      "text": "Esto lo contó una asistente administrativa en Reddit, y pasó hace años, cuando casi nadie tenía celular.",
+      "e": "📱"
+    },
+    {
+      "text": "Ella trabajaba para Ray, un jefe tranquilo y con buen humor.",
+      "e": "😄"
+    },
+    {
+      "text": "Pero había otro gerente, Clint, que siempre le pasaba sus cambios de viaje, aunque no era su trabajo.",
+      "e": "🙄"
+    },
+    {
+      "text": "Un día, Clint decidió recortar gastos con una regla nueva: tarifa más baja posible, precio más bajo posible. Para todos.",
+      "e": "✂️"
+    },
+    {
+      "text": "¿El resultado? Vuelos a las cinco de la mañana y regresos a las once de la noche.",
+      "e": "✈️"
+    },
+    {
+      "text": "Nadie podía quejarse. Era la regla.",
+      "e": "🤐"
+    },
+    {
+      "text": "Unas semanas después, a Clint le tocó viajar solo para ver a un cliente.",
+      "e": "💼"
+    },
+    {
+      "text": "Y ella hizo exactamente lo que él había pedido.",
+      "e": "😇"
+    },
+    {
+      "text": "Vuelo de las cinco de la mañana. Llegó antes de que abriera el mostrador de autos de alquiler.",
+      "e": "🕔"
+    },
+    {
+      "text": "El auto estaba fuera del aeropuerto, y el primer bus de traslado salía a las ocho… justo la hora de su reunión.",
+      "e": "🚌"
+    },
+    {
+      "text": "Y eso fue apenas el comienzo.",
+      "e": "😬"
+    }
+  ],
+  "cta": "¿Tú habrías hecho lo mismo? Comenta, y sígueme para la parte dos.",
+  "endcard": "Parte 2 mañana",
+  "voice": "es_MX-claude-high",
+  "speed": 1.08,
+  "music": true
+}

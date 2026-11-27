@@ -1,0 +1,14 @@
+{
+  "series": [
+    {
+      "slug": "tarifa",
+      "title": "La regla del jefe",
+      "source": "https://yourmileagemayvary.com/2026/04/08/lowest-possible-fare-lowest-possible-rate/",
+      "parts": 2,
+      "published": [],
+      "next_part": 1,
+      "notes": "Parte 1 ya está en scripts/tarifa-p1.json y videos/tarifa-p1.mp4 (lista, sin publicar). Parte 2: hotel barato sin seguridad, auto robado, reunión perdida, viaje doble; Clint intenta despedirla pero ella reporta a Ray; contabilidad descubre que Clint se subía de clase; su departamento 'pierde' vuelos y en un mes se eliminan las reglas. Cerrar con 'Mi lectura'."
+    }
+  ],
+  "used_topics": ["tarifa más baja posible (r/MaliciousCompliance, CatlessBoyMom)"]
+}
