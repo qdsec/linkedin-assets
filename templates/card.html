@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1350px;background:#0E1422;color:#E8ECF4;font-family:Inter,Segoe UI,Arial,sans-serif;display:flex;flex-direction:column;padding:84px 80px 64px;position:relative;overflow:hidden}
+body:before{content:"";position:absolute;right:-220px;top:-220px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,#2F6BFF55,transparent 70%)}
+.tag{display:inline-flex;gap:12px;align-items:center;font:600 26px JetBrains Mono,monospace;color:#7FA6FF;letter-spacing:.04em;text-transform:uppercase}
+.tag b{background:#2F6BFF;color:#fff;border-radius:10px;padding:6px 14px}
+h1{font-size:92px;line-height:1.05;font-weight:800;margin:40px 0 28px;letter-spacing:-.02em}
+h1 em{font-style:normal;color:#5B8CFF}
+.lead{font-size:34px;line-height:1.4;color:#B7C0D3;max-width:900px}
+ul{list-style:none;margin:48px 0 0;display:grid;gap:22px}
+li{font-size:32px;line-height:1.35;padding-left:46px;position:relative}
+li:before{content:"→";position:absolute;left:0;color:#5B8CFF;font-weight:800}
+pre{margin-top:48px;background:#0A0F1A;border:2px solid #1E2A44;border-radius:18px;padding:30px 34px;font:28px/1.55 JetBrains Mono,monospace;color:#D6DEEE}
+.k{color:#7FA6FF}.s{color:#8BD5A0}.c{color:#6B7891}
+main{flex:1;display:flex;flex-direction:column;justify-content:center}
+footer{display:flex;justify-content:space-between;align-items:center;border-top:2px solid #1E2A44;padding-top:30px;font-size:26px;color:#8D97AD}
+footer strong{color:#E8ECF4;font-size:30px}
+</style></head><body>
+<main><div class="tag"><b>#01</b> Fundamentos</div>
+<h1>¿Qué es <em>programar</em>?</h1>
+<p class="lead">Programar es darle a una computadora instrucciones exactas, en orden, para resolver un problema.</p>
+<ul>
+<li>Un <b>algoritmo</b> es la receta: pasos claros y finitos.</li>
+<li>Un <b>lenguaje</b> (C#, Python…) es cómo se la escribes.</li>
+<li>Primero piensa el algoritmo; después escribe el código.</li>
+</ul>
+<pre><span class="c">// Algoritmo: ¿es par?</span>
+<span class="k">bool</span> EsPar(<span class="k">int</span> n) =&gt; n % <span class="s">2</span> == <span class="s">0</span>;</pre>
+</main><footer><div><strong>Luis Molina</strong><br>AI &amp; Automation Engineer · .NET · IA</div><div>linkedin.com/in/luismolinadev97</div></footer>
+</body></html>
