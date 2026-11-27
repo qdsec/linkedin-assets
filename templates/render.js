@@ -3,7 +3,7 @@
 //
 // spec.json:
 // {
-//   "variant": "edu" | "ia" | "tip" | "story" | "trend",
+//   "variant": "edu" | "ia" | "tip" | "story" | "trend" | "debate",
 //   "tag": "Fundamentos",            // etiqueta superior
 //   "number": "01",                  // opcional: número del post educativo
 //   "title": "¿Qué es *programar*?", // *texto* = palabra resaltada
@@ -35,6 +35,7 @@ const THEMES = {
   ia:    { accent: '#B794FF', chip: '#7C4DFF', glow: '#7C4DFF55', label: 'IA para todos' },
   story: { accent: '#FFB454', chip: '#E08A12', glow: '#E08A1255', label: 'Historia real' },
   trend: { accent: '#FF6B8B', chip: '#E0335A', glow: '#E0335A55', label: 'Tendencia' },
+  debate: { accent: '#4FD1E8', chip: '#0E9DB8', glow: '#0E9DB855', label: 'Conversemos' },
 };
 const t = THEMES[spec.variant] || THEMES.edu;
 
