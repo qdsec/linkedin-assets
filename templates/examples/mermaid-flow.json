@@ -1,0 +1,1 @@
+{"variant": "ia", "layout": "mermaid", "title": "¿Puedo pegar esto en una *IA*?", "mermaid": "flowchart TD\n  A[Quiero pegar un texto] --> B{¿Datos personales<br/>o de clientes?}\n  B -- Sí --> C[Anonimízalo]\n  B -- No --> D{¿Confidencial?}\n  C --> D\n  D -- Sí --> E[Solo la IA<br/>de tu empresa]\n  D -- No --> F[Adelante ✓]"}

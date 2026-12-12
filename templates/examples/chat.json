@@ -1,0 +1,2 @@
+{"variant":"ia","layout":"chat","title":"Pídele que te *examine*","lead":"Estudiar con IA no es pedir un resumen.",
+"chat":[{"from":"user","text":"Actúa como mi tutor. Hazme 5 preguntas sobre **[tema]**, una por una. Si fallo, dame una pista."},{"from":"ai","text":"¡Perfecto! Pregunta 1 de 5: ¿qué diferencia hay entre…?"},{"from":"user","text":"Creo que es…"},{"from":"ai","text":"Casi. Pista: piensa en **cuándo** se ejecuta. ¿Lo intentas otra vez?"}]}

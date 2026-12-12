@@ -1,0 +1,4 @@
+{"variant":"edu","layout":"code","number":"28","tag":"Ingeniería","title":"Tu índice no se usa por *esto*",
+"before":{"label":"Index Scan","code":"WHERE YEAR(Fecha) = 2026"},
+"after":{"label":"Index Seek","code":"WHERE Fecha >= '2026-01-01'\n  AND Fecha <  '2027-01-01'"},
+"note":"Si aplicas una función a la columna, el motor **no puede buscar directo** en el índice."}

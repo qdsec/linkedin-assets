@@ -1,0 +1,3 @@
+{"variant":"trend","layout":"stat","tag":"Seguridad","title":"orjson: 5 fallas *sin parche*",
+"stat":{"value":"238M","label":"descargas al mes"},
+"bullets":["Revisa tus **dependencias indirectas**","Cambiar de versión **no lo resuelve**"]}

@@ -1,0 +1,2 @@
+{"variant":"edu","layout":"flow","number":"09","tag":"Fundamentos","title":"¿Qué pasa al abrir una *web*?",
+"steps":[{"t":"Navegador","d":"Escribes la URL y pulsas Enter"},{"t":"DNS","d":"Traduce el dominio a una IP"},{"t":"Petición HTTP","d":"GET /productos viaja al servidor"},{"t":"Servidor","d":"Consulta la base de datos y responde 200 OK"},{"t":"Render","d":"El navegador dibuja la página"}]}

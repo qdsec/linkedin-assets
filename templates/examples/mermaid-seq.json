@@ -1,0 +1,2 @@
+{"variant":"edu","layout":"mermaid","number":"21","tag":".NET y C#","title":"Cómo funciona un *JWT*",
+"mermaid":"sequenceDiagram\n  participant U as Usuario\n  participant A as API\n  participant DB as Base de datos\n  U->>A: Login (usuario y clave)\n  A->>DB: Verifica credenciales\n  DB-->>A: OK\n  A-->>U: Devuelve el JWT firmado\n  U->>A: GET /pedidos + Bearer JWT\n  A-->>U: 200 OK (sin consultar sesión)"}
