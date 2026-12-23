@@ -1,0 +1,59 @@
+# Lo que NADIE te explicó: guía de producción
+
+Videos verticales de 60 a 80 s (1080x1920, 30 fps) con curiosidades cotidianas y temas de actualidad, para YouTube y Facebook. LinkedIn nunca se usa para este canal.
+
+## Reglas que no se negocian
+1. **Nada inventado.** Todo dato del guion se valida antes con al menos 2 fuentes independientes, o 1 muy confiable (organismo oficial, universidad, institución científica). Si un dato no se puede validar, se quita. Si no hay consenso, el video lo dice.
+2. **Un arte distinto por tema.** No se repite el estilo de ninguno de los últimos 4 videos.
+3. **Una música distinta por tema**, según su ánimo, y siempre por debajo de la voz.
+4. **Tono sobrio en tragedias**: sin alarmismo, sin cifras de víctimas como gancho, cifras con fecha y una recomendación útil.
+5. Sin logos, personajes ni obras de terceros, sin rostros de personas reales. Sin política partidista ni consejos médicos.
+6. La descripción siempre dice "Animación y voz hechas con ayuda de IA".
+
+## Guion (guiones/<nombre>.txt)
+- 1.000 a 1.300 caracteres, de 9 a 12 párrafos separados por una línea en blanco. Cada párrafo es una escena.
+- Párrafo 1: gancho que contradice lo que la gente cree o plantea una pregunta. Último párrafo: pregunta fácil de responder.
+- Frases cortas, español latinoamericano neutro, tuteo. Números escritos en palabras.
+
+## Voz (voz-luis/<nombre>.mp3 y .json)
+La genera la tarea "Voz del canal" con el texto exacto y la sube a la rama `voz-<primer nombre>`. El .json trae el tiempo de cada letra; el texto del guion debe ser idéntico.
+
+## Animación (pipeline/explainer_<nombre>.py)
+`explainer_nino.py` es el motor: voz, subtítulos palabra por palabra, transiciones, mezcla y utilidades de dibujo (label, big, arrow, cloud, shadowed, poly, smooth...). Para un video nuevo se crea un archivo que lo importa y define:
+
+- `N.TEXTS` (párrafos), `N.SC` (un nombre por párrafo) y `N.scene = scene`.
+- `scene(ctx, sc, p, t, w, T)`: dibuja un cuadro. `p` va de 0 a 1 en la escena, `t` son segundos en la escena, `T` el tiempo global y `w("palabra")` el segundo en que la voz dice esa palabra. Los elementos aparecen cuando se nombran.
+- `N.POST = f(cuadro, T)`: textura final (papel, grano, mosaico). `N.OVER`: textos nítidos por encima de la textura.
+- `N.MOOD`, `N.ENERGY = {escena: 0..3}`, `N.HITS = [(escena, palabra)]` y `N.MUSIC_SEED`: la música.
+
+Ejemplos: `explainer_nochebuena.py` (siluetas y luz) y `explainer_navidad25.py` (mosaico, con textos por encima).
+
+Zonas: subtítulos en y=330 (no poner nada entre 250 y 420); contenido entre 450 y 1650; marca en y=1810. Texto a más de 40 px de los bordes.
+
+```
+bash shorts/setup-canal.sh
+python3 shorts/pipeline/explainer_X.py CARPETA --voice shorts/voz-luis/X.mp3 --stills auto   # 2 cuadros por escena
+python3 shorts/pipeline/explainer_X.py shorts/videos/X.mp4 --voice shorts/voz-luis/X.mp3     # video final
+python3 shorts/pipeline/explainer_X.py NUEVO.mp4 --voice ... --audio VIDEO.mp4              # cambia solo el sonido
+```
+
+## Estilos
+Usados: calle de noche (semáforo), mapa de papel (El Niño), ventanas de noche (Nochebuena), mosaico romano (25 de diciembre). Por usar: afiche retro, despiece 3D, maqueta en corte, luz y espacio, lámina científica, gráfico abstracto (ver estilos/estilos-visuales.png). Se pueden crear otros: tiza en pizarra, sellos postales, vitral, plano técnico, recortes de revista, neón, bordado, acuarela.
+
+## Música (pipeline/music.py)
+Se compone aquí y se toca con el banco FluidR3 (licencia MIT), así que no hay reclamos de derechos.
+
+| Ánimo | Para qué temas |
+| --- | --- |
+| intriga | misterios, clima, riesgos, "lo que no ves" |
+| jugueton | cocina, casa, animales, mitos |
+| tecno | teléfonos, autos, ciudad, máquinas |
+| epico | espacio, aviones, grandes obras, naturaleza extrema |
+| calido | plantas, cuerpo humano, familia, agua |
+| romano | historia, religión, origen de costumbres |
+| villancico | Navidad |
+
+Se pueden agregar ánimos a `MOODS`; no se usa la misma combinación de ánimo y tempo dos videos seguidos. Energía 0 para momentos íntimos o serios, 3 para la revelación. Nada de colchones lentos y melancólicos de fondo.
+
+## Revisión antes de entregar
+Mirar 2 cuadros por escena: textos completos, sin encimarse, dibujo correcto. Volumen total cerca de -14 LUFS. Duración entre 60 y 85 s. Comparar cada cifra del guion con su fuente.
