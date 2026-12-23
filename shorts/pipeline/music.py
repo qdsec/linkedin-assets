@@ -95,7 +95,7 @@ def _lufs(path, flt="anull"):
     return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r)[-1])
 
 
-def mix(voice, music, out, dur, extra=None, under=-16.5, extra_vol=.10):
+def mix(voice, music, out, dur, extra=None, under=-16.5, extra_vol=.055):
     """under = LU de la música respecto a la voz antes de que la voz la empuje hacia abajo."""
     vf = "highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=120,equalizer=f=3500:t=q:w=1.2:g=2.5"
     mf = "highpass=f=45,equalizer=f=2300:t=q:w=0.8:g=-5,equalizer=f=500:t=q:w=1:g=-2"
