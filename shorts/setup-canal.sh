@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Prepara el entorno para los videos de "Lo que NADIE te explicó" (idempotente).
-set -uo pipefail
+set -u
 if ! command -v fluidsynth >/dev/null || [ ! -f /usr/share/sounds/sf2/FluidR3_GM.sf2 ]; then
   apt-get install -y -qq fluidsynth fluid-soundfont-gm >/dev/null 2>&1 || { apt-get update -qq >/dev/null 2>&1; apt-get install -y -qq fluidsynth fluid-soundfont-gm >/dev/null 2>&1; }
 fi
