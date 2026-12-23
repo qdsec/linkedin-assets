@@ -78,7 +78,7 @@ def score(mood, scenes, dur, wav, energy=None, hits=(), seed=0, tail=1.5):
                 for p, n, v in data:
                     if on(t0 + p * beat): add(9, n, v, t0 + p * beat, .2)
         if b % 4 == 3 and en_at(t0) >= 2: [add(9, 43 - k, 58 + 9 * k, t0 + bar - beat + k * beat / 3, .2) for k in range(3)]       # remate
-    for h in hits: ev += [(h, h + 1.2, 9, 41, 104), (h, h + 1.6, 9, 49, 58)] + [(h, h + 1.0, chans[0], M["key"] + x, 84) for x in (0, 7, 12)]
+    for h in hits: ev += [(h, h + 1.2, 9, 41, 92), (h, h + 1.6, 9, 49, 46)] + [(h, h + 1.0, chans[0], M["key"] + x, 84) for x in (0, 7, 12)]
     root = M["key"]; third = sc[2]; ev += [(end, dur, chans[0], root + x, 88) for x in (0, 7, 12, 12 + third, 19)] + [(end, dur, 9, 49, 48)]
     mid = mido.MidiFile(ticks_per_beat=1000); tr = mido.MidiTrack(); mid.tracks.append(tr); tr.append(mido.MetaMessage("set_tempo", tempo=1000000, time=0))
     msgs = [(0, mido.Message("control_change", channel=9, control=7, value=88))]
@@ -95,7 +95,7 @@ def _lufs(path, flt="anull"):
     return float(re.findall(r"I:\s+(-?[\d.]+) LUFS", r)[-1])
 
 
-def mix(voice, music, out, dur, extra=None, under=-11.5, extra_vol=.10):
+def mix(voice, music, out, dur, extra=None, under=-16.5, extra_vol=.10):
     """under = LU de la música respecto a la voz antes de que la voz la empuje hacia abajo."""
     vf = "highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=120,equalizer=f=3500:t=q:w=1.2:g=2.5"
     mf = "highpass=f=45,equalizer=f=2300:t=q:w=0.8:g=-5,equalizer=f=500:t=q:w=1:g=-2"

@@ -55,5 +55,7 @@ Se compone aquí y se toca con el banco FluidR3 (licencia MIT), así que no hay 
 
 Se pueden agregar ánimos a `MOODS`; no se usa la misma combinación de ánimo y tempo dos videos seguidos. Energía 0 para momentos íntimos o serios, 3 para la revelación. Nada de colchones lentos y melancólicos de fondo.
 
+La música acompaña, no compite: la voz siempre es la protagonista. El nivel está en `mix(under=-16.5)` y no se sube; en las pausas la música debe quedar unos 18 a 21 dB por debajo de la voz.
+
 ## Revisión antes de entregar
 Mirar 2 cuadros por escena: textos completos, sin encimarse, dibujo correcto. Volumen total cerca de -14 LUFS. Duración entre 60 y 85 s. Comparar cada cifra del guion con su fuente.
