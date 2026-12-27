@@ -1,0 +1,15 @@
+# Fuentes: ¿Qué hay dentro de tu teléfono? (validado el 27 dic 2026)
+| Dato del guion | Fuente | Enlace |
+| --- | --- | --- |
+| La pantalla gira porque el acelerómetro mide la gravedad | Android Developers; Analog Devices (vertical y horizontal) | https://android-developers.googleblog.com/2010/09/one-screen-turn-deserves-another.html?hl=en · https://www.analog.com/en/resources/technical-articles/accelerometer-and-gyroscopes-sensors-operation-sensing-and-applications.html |
+| Cabe en un chip más pequeño que un grano de arroz (2 × 2 × 0,95 mm; el arroz mide más de 5 mm de largo) | Bosch Sensortec BMA400; FAO/IRRI | https://www.bosch-sensortec.com/media/boschsensortec/downloads/product_flyer/bst-bma400-fl000.pdf · https://www.fao.org/3/t0567e/t0567e07.htm |
+| Bloque de silicio colgado de resortes | UC Santa Bárbara (clase ME141B); arXiv 1507.02224 (modelo del acelerómetro del teléfono) | https://sites.engineering.ucsb.edu/~sumita/courses/Courses/ME141B/ME141B_lecture_11_F10.pdf · https://arxiv.org/pdf/1507.02224 |
+| Todo teléfono actual trae un acelerómetro de este tipo | Artículo revisado por pares (PMC7411979) | https://pmc.ncbi.nlm.nih.gov/articles/PMC7411979 |
+| Se mueve más de mil veces menos que el grosor de un cabello | MIT (x = a/ω²: unos 5 nm con 1 g en el chip del ejemplo, cálculo propio); UC Santa Bárbara (20 nm como máximo); arXiv 1911.10250 (chip comercial, 5,5 kHz: unos 8 nm con 1 g, cálculo propio); cabello: 80.000 a 100.000 nm (nano.gov) | https://ocw.mit.edu/courses/6-777j-design-and-fabrication-of-microelectromechanical-devices-spring-2007/ac239b93c513076d77e12cb8b50d6b27_07lecture24.pdf · https://arxiv.org/pdf/1911.10250 · https://www.nano.gov/about-nanotechnology/just-how-small-is-nano |
+| Dientes como peines; cambia la distancia y cambia la señal (capacitancia) | UC Santa Bárbara; MIT; Analog Devices | los anteriores |
+| Rejilla transparente bajo el vidrio | Universidad de Míchigan (filas y columnas de ITO); MIT ("grid of electrodes") | https://c3.eecs.umich.edu/techbriefs/tb18.pdf · https://engineering.mit.edu/ask-an-engineer/how-do-touch-sensitive-screens-work |
+| No hace falta presionar; el dedo altera el campo; con guante común casi no responde | BYU Design Review; USC Illumin; McGill | https://www.designreview.byu.edu/collections/explained-how-touchscreens-work · https://illumin.usc.edu/?p=3985 · https://mcgill.ca/x/iEA |
+| La vibración es un motorcito que mueve un peso (giratorio o lineal) | BYU Design Review; Texas Instruments; Precision Microdrives | https://www.designreview.byu.edu/collections/explained-haptic-vibrations-for-phone-notifications · https://ti.com/lit/pdf/ssztap9 · https://www.precisionmicrodrives.com/ab-014 |
+| Satélites a unos 20.000 km (20.200); mide la distancia a cada uno y calcula la posición (mínimo 4) | NIST; NOAA | https://www.nist.gov/node/1875741 · https://geodesy.noaa.gov/INFO/facts/gps.shtml |
+
+Cambios respecto al guion anterior: "unos nanómetros" pasó a "más de mil veces menos que un cabello", porque la cifra exacta depende del chip; se quitó "no le pregunta a nadie dónde estás" (el teléfono también puede ayudarse de la red y del wifi).
