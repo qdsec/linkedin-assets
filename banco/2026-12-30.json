@@ -1,0 +1,11 @@
+{
+ "fecha": "2026-12-30",
+ "dueAt": "2026-12-30T12:00:00-05:00",
+ "tipo": "HISTORIA REAL",
+ "spec": "templates/ilustra/ejemplos/comic-historia.json",
+ "imagen": "images/2026-12-30-1200.png",
+ "texto": "Un comando mal ejecutado y adiós al 90% de Toy Story 2.\n\nNo es una metáfora. Pasó en Pixar, en 1998.\n\nAlguien quiso limpiar archivos y lanzó el borrado en el lugar equivocado. En las pantallas del equipo, los personajes empezaron a desaparecer por partes.\n\n\"Tranquilos, hay respaldo\".\n\nEl respaldo llevaba tiempo fallando. En silencio. 💀\n\n¿Quién salvó la película? Una directora técnica que trabajaba desde casa por su bebé y tenía una copia en su computadora.\n\nFueron por ella en auto y la llevaron al estudio envuelta en mantas, como si fuera de cristal.\n\nLo que deja la historia:\n→ Un respaldo que nunca restauraste no es un respaldo. Es un deseo.\n→ Ten una copia fuera del sistema principal.\n→ Que un borrado masivo no dependa de que nadie se equivoque.\n\n¿Cuándo probaste tu último respaldo?\nA) Este mes\nB) Este año\nC) Mejor cambiemos de tema 😬\n\n#Tecnología #HistoriasReales #DesarrolloDeSoftware #DevOps",
+ "firstComment": "Fuentes: https://www.techspot.com/news/112848-how-pixar-nearly-deleted-toy-story-2-single.html y https://creativebloq.com/art/animation/the-day-pixar-accidentally-deleted-toy-story-2",
+ "altText": "Cómic de 4 viñetas: alguien ejecuta un borrado en Pixar, desaparece cerca del 90% de Toy Story 2, el respaldo fallaba en silencio y una copia en casa de una empleada salva la película.",
+ "comentarioSugerido": "Dato extra: después del rescate, Pixar decidió que la historia no estaba a la altura y rehízo gran parte de la película. ¿Tú habrías empezado de nuevo?"
+}

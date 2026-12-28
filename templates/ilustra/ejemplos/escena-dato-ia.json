@@ -1,0 +1,61 @@
+{
+ "layout": "escena",
+ "color": "amarillo",
+ "etiqueta": "IA en el trabajo",
+ "titulo": "¿Le confiarías algo *importante* a la IA?",
+ "arte": [
+  {
+   "k": "cifra",
+   "x": 190,
+   "y": -640,
+   "r": 150,
+   "text": "83%",
+   "abajo": "la usa en su trabajo",
+   "color": "#5B3DF5",
+   "giro": -8
+  },
+  {
+   "k": "cifra",
+   "x": 888,
+   "y": -640,
+   "r": 150,
+   "text": "6,6%",
+   "abajo": "le confía lo importante",
+   "color": "#FF4F5E",
+   "giro": 7
+  },
+  {
+   "k": "robot",
+   "x": 300,
+   "y": 0,
+   "s": 1.12,
+   "animo": "seguro",
+   "der": "pulgar"
+  },
+  {
+   "k": "persona",
+   "x": 770,
+   "y": 0,
+   "s": 1.02,
+   "animo": "sospecha",
+   "izq": "barbilla",
+   "der": "cadera",
+   "pelo": "rizos",
+   "piel": "b",
+   "ropa": "#3FD6A8",
+   "lentes": true
+  },
+  {
+   "k": "globo",
+   "x": 540,
+   "y": -590,
+   "w": 260,
+   "size": 40,
+   "text": "¡Quedó perfecto! Ni lo revises",
+   "cola": [
+    370,
+    -440
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "layout": "escena",
+ "color": "noche",
+ "etiqueta": "Bug famoso",
+ "titulo": "El 31 de diciembre que *congeló* a los Zune",
+ "arte": [
+  {
+   "k": "confeti",
+   "x": 540,
+   "y": -260,
+   "w": 1040,
+   "h": 560,
+   "n": 46
+  },
+  {
+   "k": "reproductor",
+   "x": 280,
+   "y": -18,
+   "s": 1.12,
+   "animo": "panico"
+  },
+  {
+   "k": "hielo",
+   "x": 280,
+   "y": 0,
+   "w": 350,
+   "h": 500
+  },
+  {
+   "k": "persona",
+   "x": 800,
+   "y": 0,
+   "s": 0.92,
+   "animo": "confundido",
+   "brazos": "encoge",
+   "pelo": "gorro",
+   "colorPelo": "#FF4F5E",
+   "piel": "b",
+   "ropa": "#4CC3FF"
+  },
+  {
+   "k": "codigo",
+   "x": 560,
+   "y": -560,
+   "size": 32,
+   "text": "while (days > 365)\n  if (IsLeapYear(year))\n!    if (days > 366)  // ¿y si es 366?\n      days -= 366;"
+  },
+  {
+   "k": "calendario",
+   "x": 546,
+   "y": 6,
+   "s": 0.86,
+   "arriba": "DÍA",
+   "text": "366",
+   "size": 84
+  }
+ ]
+}

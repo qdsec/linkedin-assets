@@ -1,0 +1,11 @@
+{
+ "fecha": "2026-12-31",
+ "dueAt": "2026-12-31T11:00:00-05:00",
+ "tipo": "BUG FAMOSO",
+ "spec": "templates/ilustra/ejemplos/escena-bug.json",
+ "imagen": "images/2026-12-31-1100.png",
+ "texto": "31 de diciembre de 2008: los Zune de 30 GB amanecieron congelados.\n\nZune era el reproductor de música de Microsoft. Y ese día no sonó ni una canción. 🥶\n\n¿El culpable? Un año bisiesto.\n\nEl reloj interno calculaba el año restando días:\n→ ¿Quedan más de 365? Sigue restando.\n→ ¿Es bisiesto? Resta solo si quedan más de 366.\n\nEl 31 de diciembre de 2008 era el día 366 exacto.\n\nMás que 365: sigue. Más que 366: no. Resultado: un bucle infinito, dando vueltas sin restar nada.\n\n¿La solución oficial? Dejar que se agotara la batería, recargar y encender al día siguiente. \"Espera a mañana\", versión corporativa.\n\nLa lección: los errores viven en los bordes. Prueba siempre el 0, el 1, el último, el 29 de febrero… y el día 366.\n\nY hoy, 31 de diciembre, la pregunta seria: ¿harías un deploy?\nSí / No / Ya apagué la laptop\n\n#Programación #Tecnología #DesarrolloDeSoftware #Bugs",
+ "firstComment": "Fuentes: https://blog.citp.princeton.edu/2009/01/12/debugging-zune-blackout/ y https://www.computerworld.com/article/2529992/zune-chokes-on-leap-year-bug.html",
+ "altText": "Caricatura: un reproductor de música asustado dentro de un bloque de hielo, un calendario con el día 366, una persona confundida y el código del bucle que no terminaba.",
+ "comentarioSugerido": "El arreglo cabe en una línea: contemplar el caso \"igual a 366\" y salir del bucle. ¿Cuál es el bug de fechas más raro que has visto?"
+}

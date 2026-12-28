@@ -1,0 +1,11 @@
+{
+ "fecha": "2027-01-02",
+ "dueAt": "2027-01-02T09:00:00-05:00",
+ "tipo": "CONVERSACIÓN",
+ "spec": "templates/ilustra/ejemplos/vs-vacante.json",
+ "imagen": "images/2027-01-02-0900.png",
+ "texto": "Pedían más de 4 años de experiencia en FastAPI. FastAPI tenía 1,5.\n\n¿Quién se dio cuenta? Su propio creador. Ni él podía postular. 🫠\n\nLo contó en redes en 2020 y se volvió viral, porque todos hemos visto una vacante así.\n\nLa parte seria: los años son fáciles de escribir en un aviso, pero dicen poco.\n\nDos personas con \"4 años en X\" pueden haber hecho cosas totalmente distintas.\n\nQuizá sirve más preguntar:\n→ ¿Qué problema resolviste con eso?\n→ ¿Qué harías distinto hoy?\n\nY si buscas trabajo: cumplir una parte de la lista también cuenta. A veces nadie la cumple entera. Literalmente.\n\n¿Qué es lo más absurdo que has visto en una vacante?\nA) 5 años de experiencia para un puesto junior\nB) Un puesto que en realidad son tres\nC) \"Salario competitivo\" sin decir cuánto\n\n#Empleo #Trabajo #Tecnología #Reclutamiento",
+ "firstComment": "Fuentes: https://dzone.com/articles/fastapi-creator-sebastian-ramirez-interview-7 y https://boredpanda.com/unrealistic-criteria-hiring-professionals-recruiters",
+ "altText": "Caricatura en dos lados: una vacante pide más de 4 años con FastAPI; al otro lado, el creador de FastAPI junto a un pastel de 1,5 años dice \"Pero… ¡si la hice yo!\".",
+ "comentarioSugerido": "Para compensar: ¿cuál es la mejor vacante que has leído, la que sí daba ganas de postular?"
+}

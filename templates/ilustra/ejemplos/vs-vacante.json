@@ -1,0 +1,77 @@
+{
+ "layout": "vs",
+ "color": "lila",
+ "etiqueta": "Pasó de verdad",
+ "titulo": "Ni su *creador* podía postular",
+ "vs": "¿QUÉ?",
+ "vsY": 0.47,
+ "lados": [
+  {
+   "texto": "Lo que pedía la vacante",
+   "color": "celeste",
+   "arte": [
+    {
+     "k": "documento",
+     "x": 246,
+     "y": -460,
+     "w": 340,
+     "h": 230,
+     "rot": -3,
+     "text": "4+ años con FastAPI",
+     "size": 50
+    },
+    {
+     "k": "persona",
+     "x": 215,
+     "y": 0,
+     "s": 0.94,
+     "animo": "feliz",
+     "der": "senala",
+     "izq": "cadera",
+     "pelo": "mono",
+     "ropa": "#5B3DF5",
+     "colorPelo": "#2A1A12",
+     "piel": "c"
+    }
+   ]
+  },
+  {
+   "texto": "La edad de FastAPI",
+   "color": "coral",
+   "arte": [
+    {
+     "k": "persona",
+     "x": 318,
+     "y": 0,
+     "s": 0.86,
+     "animo": "confundido",
+     "pelo": "copete",
+     "ropa": "#FFD93B",
+     "lentes": true,
+     "izq": "cadera",
+     "der": "encoge"
+    },
+    {
+     "k": "pastel",
+     "x": 122,
+     "y": 14,
+     "s": 0.9,
+     "text": "1,5 años",
+     "size": 50
+    },
+    {
+     "k": "globo",
+     "x": 255,
+     "y": -560,
+     "w": 250,
+     "size": 38,
+     "text": "Pero… ¡si la hice yo!",
+     "cola": [
+      318,
+      -424
+     ]
+    }
+   ]
+  }
+ ]
+}

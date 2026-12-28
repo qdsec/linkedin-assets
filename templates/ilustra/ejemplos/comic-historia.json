@@ -1,0 +1,134 @@
+{
+ "layout": "comic",
+ "color": "amarillo",
+ "etiqueta": "Historia real",
+ "titulo": "El comando que *casi borra* Toy Story 2",
+ "vinetas": [
+  {
+   "texto": "1998. Alguien limpia archivos en un servidor de Pixar.",
+   "color": "celeste",
+   "arte": [
+    {
+     "k": "persona",
+     "x": 130,
+     "y": 480,
+     "s": 0.84,
+     "animo": "feliz",
+     "der": "abajo",
+     "pelo": "corto",
+     "ropa": "#FF8A3D"
+    },
+    {
+     "k": "escritorio",
+     "x": 265,
+     "y": 420,
+     "w": 520,
+     "s": 1
+    },
+    {
+     "k": "monitor",
+     "x": 350,
+     "y": 282,
+     "s": 0.86,
+     "text": "rm -r -f *",
+     "size": 38
+    }
+   ]
+  },
+  {
+   "texto": "En segundos desaparece cerca del 90% de la película.",
+   "color": "coral",
+   "arte": [
+    {
+     "k": "persona",
+     "x": 130,
+     "y": 390,
+     "s": 0.76,
+     "animo": "panico",
+     "brazos": "cabeza",
+     "pelo": "corto",
+     "ropa": "#FF8A3D"
+    },
+    {
+     "k": "basurero",
+     "x": 350,
+     "y": 384,
+     "s": 1.1
+    },
+    {
+     "k": "cinta",
+     "x": 352,
+     "y": 176,
+     "s": 0.62,
+     "rot": -24
+    },
+    {
+     "k": "golpe",
+     "x": 350,
+     "y": 62,
+     "text": "¡PUF!",
+     "size": 96
+    }
+   ]
+  },
+  {
+   "texto": "¿Y el respaldo automático? Fallaba en silencio.",
+   "color": "lila",
+   "arte": [
+    {
+     "k": "servidor",
+     "x": 160,
+     "y": 386,
+     "s": 0.82,
+     "animo": "dormido"
+    },
+    {
+     "k": "zzz",
+     "x": 262,
+     "y": 130,
+     "s": 0.62
+    },
+    {
+     "k": "cartel",
+     "x": 356,
+     "y": 330,
+     "text": "RESPALDO: OK ✓",
+     "size": 30,
+     "giro": -5,
+     "color": "#FFD93B",
+     "w": 200
+    }
+   ]
+  },
+  {
+   "texto": "La salvó una copia: la de una empleada que trabajaba en casa con su bebé.",
+   "color": "menta",
+   "arte": [
+    {
+     "k": "persona",
+     "x": 120,
+     "y": 392,
+     "s": 0.74,
+     "animo": "feliz",
+     "der": "senala",
+     "izq": "cadera",
+     "pelo": "largo",
+     "colorPelo": "#8A3B1E",
+     "ropa": "#5B3DF5"
+    },
+    {
+     "k": "pcMantas",
+     "x": 330,
+     "y": 320,
+     "s": 0.86
+    },
+    {
+     "k": "bebe",
+     "x": 410,
+     "y": 392,
+     "s": 0.62
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "fecha": "2026-12-29",
+ "dueAt": "2026-12-29T11:30:00-05:00",
+ "tipo": "IA EN EL TRABAJO",
+ "spec": "templates/ilustra/ejemplos/escena-dato-ia.json",
+ "imagen": "images/2026-12-29-1130.png",
+ "texto": "83% usa IA en su trabajo. Solo 6,6% le confía lo importante.\n\nEs ese compañero rapidísimo… al que siempre le revisas todo. 😅\n\nLo dice la encuesta 2026 de Stack Overflow a gente de tecnología: más de 30.000 respuestas de 169 países.\n\n¿Y qué eligió casi la mitad (48%)? \"Confío cuando puedo comprobarlo fácilmente\".\n\nSuena obvio, pero es una gran regla para cualquiera, programe o no:\n\n→ Fácil de comprobar (un resumen de algo que ya leíste, una fórmula): adelante.\n→ Difícil de comprobar (una cifra, una ley, una cita): pide la fuente y ábrela.\n→ Imposible de deshacer (borrar, pagar, enviar): el botón lo aprietas tú.\n\nLa IA no se pone nerviosa cuando se equivoca. Tú sí deberías. 👀\n\n¿Qué NO le dejarías hacer a la IA ni loco? Responde con una palabra.\n\n#InteligenciaArtificial #Trabajo #Productividad #Tecnología",
+ "firstComment": "Fuente: https://survey.stackoverflow.co/2026/ai/data",
+ "altText": "Caricatura: un robot con gafas de sol dice \"¡Quedó perfecto! Ni lo revises\" y una persona lo mira con sospecha. 83% usa IA en su trabajo; 6,6% le confía lo importante.",
+ "comentarioSugerido": "Si no se te ocurre ninguna, ahí van tres candidatas: contraseñas, pagos y mensajes al jefe."
+}
