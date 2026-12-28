@@ -38,7 +38,7 @@ python3 shorts/pipeline/explainer_X.py NUEVO.mp4 --voice ... --audio VIDEO.mp4  
 ```
 
 ## Estilos
-Usados: calle de noche (semáforo), mapa de papel (El Niño), ventanas de noche (Nochebuena), mosaico romano (25 de diciembre), isométrico pop (tarjeta), afiche retro (pollo), despiece 3D (teléfono; motor de perspectiva en `explainer_telefono.py`). Por usar: maqueta en corte, luz y espacio, lámina científica, gráfico abstracto (ver estilos/estilos-visuales.png). Se pueden crear otros: tiza en pizarra, sellos postales, vitral, plano técnico, recortes de revista, neón, bordado, acuarela.
+Usados: calle de noche (semáforo), mapa de papel (El Niño), ventanas de noche (Nochebuena), mosaico romano (25 de diciembre), isométrico pop (tarjeta), afiche retro (pollo), despiece 3D (teléfono; motor de perspectiva en `explainer_telefono.py`), tiza en pizarra (perihelio). Por usar: maqueta en corte, luz y espacio, lámina científica, gráfico abstracto (ver estilos/estilos-visuales.png). Se pueden crear otros: sellos postales, vitral, plano técnico, recortes de revista, neón, bordado, acuarela.
 
 ## Música (pipeline/music.py)
 Se compone aquí y se toca con el banco FluidR3 (licencia MIT), así que no hay reclamos de derechos.
@@ -52,6 +52,7 @@ Se compone aquí y se toca con el banco FluidR3 (licencia MIT), así que no hay 
 | calido | plantas, cuerpo humano, familia, agua |
 | romano | historia, religión, origen de costumbres |
 | urbano | dinero, compras, ciudad, vida diaria moderna |
+| vals | astronomía, relojes, cosas que giran |
 | villancico | Navidad |
 
 Se pueden agregar ánimos a `MOODS`; no se usa la misma combinación de ánimo y tempo dos videos seguidos. Energía 0 para momentos íntimos o serios, 3 para la revelación. Nada de colchones lentos y melancólicos de fondo.
