@@ -63,3 +63,12 @@ La música acompaña, no compite: la voz siempre es la protagonista. El nivel es
 
 ## Revisión antes de entregar
 Mirar 2 cuadros por escena: textos completos, sin encimarse, dibujo correcto. Volumen total cerca de -14 LUFS. Duración entre 60 y 85 s. Comparar cada cifra del guion con su fuente.
+
+## TikTok (lo sube Luis a mano desde TikTok Studio)
+Luis lo pidió el 29 dic 2026. TikTok no está en Buffer: no hay que programarlo ahí. Para cada video nuevo se escribe `guiones/<nombre>.tiktok.txt` y su contenido se incluye en el resumen a Luis, en un bloque de código para copiar, justo después de los textos de YouTube y Facebook:
+- **Texto:** gancho en la primera línea (máximo 80 caracteres), 1 frase que dé curiosidad sin contar la respuesta, una pregunta fácil, "Animación y voz hechas con ayuda de IA." y 4 o 5 hashtags (TikTok permite 5 como máximo).
+- **Portada:** el segundo exacto del cuadro con el título más claro y completo, comprobado en los cuadros revisados.
+- **Hora sugerida:** la misma del video en los otros canales.
+- **Recordatorio:** activar "Contenido generado con IA". Una publicación programada no se puede editar: hay que borrarla y subirla otra vez.
+
+Si el video queda en borrador, el texto se entrega igual, pero se le dice a Luis que no lo suba hasta aprobarlo.
