@@ -13,6 +13,13 @@ Videos verticales de 60 a 80 s (1080x1920, 30 fps) con curiosidades cotidianas y
 ## Guion (guiones/<nombre>.txt)
 - 1.000 a 1.150 caracteres (cuenta con `wc -m`), de 9 a 12 párrafos separados por una línea en blanco. Cada párrafo es una escena.
 - Párrafo 1: gancho que contradice lo que la gente cree o plantea una pregunta. Último párrafo: pregunta fácil de responder.
+- Retención (Luis lo pidió el 29 dic 2026; el primer video en TikTok se veía 15,7 s de 68,6):
+  - **Gancho:** la primera frase tiene 12 palabras como máximo y se entiende sola: algo que el espectador vive o cree, y que resulta raro o falso. Nada de contexto, fechas, definiciones ni "¿sabías que...?".
+  - Se escriben 5 ganchos distintos y se elige el más concreto, sorprendente y verdadero. En el resumen a Luis van el elegido y los 2 siguientes.
+  - **Primera recompensa antes del segundo 10:** el párrafo 2 ya revela algo sorprendente, no prepara el terreno. El contexto va después y solo si hace falta.
+  - **Giro a mitad del video** (entre los segundos 25 y 35): un dato que cambia lo que se creía hasta ahí.
+  - Cada párrafo deja una duda que responde el siguiente. Lo que no aporte se corta.
+  - Nunca prometer algo que el video no cumple ni exagerar un dato: el gancho también se valida.
 - Frases cortas, español latinoamericano neutro, tuteo. Números escritos en palabras.
 
 ## Voz (voz-luis/<nombre>.mp3 y .json)
@@ -62,6 +69,8 @@ Se pueden agregar ánimos a `MOODS`; no se usa la misma combinación de ánimo y
 La música acompaña, no compite: la voz siempre es la protagonista. El nivel está en `mix(under=-16.5)` y no se sube; en las pausas la música debe quedar unos 18 a 21 dB por debajo de la voz.
 
 ## Revisión antes de entregar
+Primeros 3 segundos: mirar los cuadros 0, 0,5, 1,5 y 3 s. Desde el cuadro 0 debe verse el dibujo principal ya completo (no trazándose ni entrando) y un título grande de 6 palabras como máximo que se entienda sin sonido. Algo importante se mueve antes del segundo 1 y la imagen cambia de forma clara al menos cada 3 s hasta el segundo 10. Si el cuadro 0 se ve vacío, se rehace.
+
 Mirar 2 cuadros por escena: textos completos, sin encimarse, dibujo correcto. Volumen total cerca de -14 LUFS. Duración entre 60 y 85 s. Comparar cada cifra del guion con su fuente.
 
 ## TikTok (lo sube Luis a mano desde TikTok Studio)
