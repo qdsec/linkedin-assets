@@ -11,12 +11,14 @@ Videos verticales de 60 a 80 s (1080x1920, 30 fps) con curiosidades cotidianas y
 6. La descripción siempre dice "Animación y voz hechas con ayuda de IA".
 
 ## Guion (guiones/<nombre>.txt)
-- 1.000 a 1.300 caracteres, de 9 a 12 párrafos separados por una línea en blanco. Cada párrafo es una escena.
+- 1.000 a 1.150 caracteres (cuenta con `wc -m`), de 9 a 12 párrafos separados por una línea en blanco. Cada párrafo es una escena.
 - Párrafo 1: gancho que contradice lo que la gente cree o plantea una pregunta. Último párrafo: pregunta fácil de responder.
 - Frases cortas, español latinoamericano neutro, tuteo. Números escritos en palabras.
 
 ## Voz (voz-luis/<nombre>.mp3 y .json)
 La genera la tarea "Voz del canal" con el texto exacto y la sube a la rama `voz-<primer nombre>`. El .json trae el tiempo de cada letra; el texto del guion debe ser idéntico.
+
+Presupuesto de ElevenLabs: 38.000 créditos por mes calendario (se cuenta 1 por carácter). Alcanza para unos 33 videos: uno diario y uno extra los días 1 y 15. Cada narración se anota en `voz-luis/consumo.csv`.
 
 ## Animación (pipeline/explainer_<nombre>.py)
 `explainer_nino.py` es el motor: voz, subtítulos palabra por palabra, transiciones, mezcla y utilidades de dibujo (label, big, arrow, cloud, shadowed, poly, smooth...). Para un video nuevo se crea un archivo que lo importa y define:
