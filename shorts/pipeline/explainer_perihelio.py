@@ -138,14 +138,18 @@ def estrellas(ctx, T, a=1.0):
 def scene(ctx, sc, p, t, w, T):
     q = lambda word, d=.45, off=-.1: ease((t - w(word) - off) / d); q0 = lambda s, d=.45: ease((t - s) / d); tt = math.floor(T * 8) / 8
     ctx.set_source_rgb(0, 0, 0); ctx.paint()
-    if sc == "hook":
-        estrellas(ctx, T, .8); cx, cy, A = 540, 1040, 420; tiza(ctx, elipse(ctx, cx, cy, A), CEL, 7, .8, q0(0, .9)); F = foco(cx, A)
-        k = ease(t / (w("sol") + .1)); x, y = orb(cx, cy, A, lerp(math.pi, PI2, k)); sol(ctx, F, cy, 92, T, 1, True)
-        d = q("sol", .4, .1); flecha(ctx, F - 105, cy + 150, x + 10, cy + 150, AMA, 9, d, 1, 24); flecha(ctx, x + 10, cy + 150, F - 105, cy + 150, AMA, 9, d, 1, 24)
-        tierra(ctx, x, y, 58, -80 - T * 40, EJE); tit(ctx, 540, 520, "ENERO:", 104, AMA, q("enero", .4)); tit(ctx, 540, 640, "LO MÁS CERCA DEL SOL", 96, BLA, q("cercano", .7))
-        n = q("nadie", .5); X = lerp(-90, 420, ease((t - w("nadie") + .9) / 2.4)); 
+    if sc == "hook":        # todo dibujado desde el cuadro 0: título, Sol y la Tierra abrigada acercándose
+        estrellas(ctx, T, .8); cx, cy, A = 540, 1160, 400; tiza(ctx, elipse(ctx, cx, cy, A), CEL, 7, .8); F = foco(cx, A)
+        k = ease(t / (w("sol") + .1)); x, y = orb(cx, cy, A, lerp(math.pi * 1.12, PI2, k)); sol(ctx, F, cy, 92, T, 1, True); R = lerp(94, 78, k); x = max(x, 118)
+        d = q("sol", .4, .1); tierra(ctx, x, y, R, -80 - T * 40, EJE)
+        ctx.save(); ctx.translate(x, y); ctx.rotate(rad(EJE)); ctx.scale(R / 330, R / 330)
+        def gorro(): ctx.move_to(-215, -262); ctx.curve_to(-200, -480, 200, -480, 215, -262); ctx.curve_to(100, -330, -100, -330, -215, -262); ctx.close_path()
+        borra(ctx, gorro); raya(ctx, gorro, ROS, 46, 1.2, 24, .85, .35); tiza(ctx, gorro, BLA, 20); borra(ctx, circ(ctx, 0, -455, 58)); tiza(ctx, circ(ctx, 0, -455, 58), BLA, 26); ctx.restore()
+        for i in range(14): ph = (T * .22 + i * .381) % 1; fx, fy = 90 + (i * 263) % 900 + 20 * math.sin(T + i), 760 + ph * 660; math.hypot(fx - F, fy - cy) > 190 and copo(ctx, fx, fy, 17 + 6 * (i % 3), T * .6 + i, .85 * min(1, ph * 6) * min(1, (1 - ph) * 6), 5)
+        tit(ctx, 540, 530, "¿MÁS CERCA DEL SOL", 108, AMA, 1); tit(ctx, 540, 660, "Y ES INVIERNO?", 128, BLA, 1)
+        X = lerp(-90, 180, ease((t - w("nadie") + .9) / 2.0))
         if t > w("nadie") - .9: persona(ctx, X, 1650, 1.0, T, BLA, 1.0)
-        tit(ctx, X + 120, 1520, "¿?", 96, ROS, q("entera", .3)); tiza(ctx, seg(ctx, (50, 1662), (1030, 1662)), GRI, 7, .8)
+        tit(ctx, X + 115, 1575, "¿?", 88, ROS, q("entera", .3)); tiza(ctx, seg(ctx, (50, 1662), (1030, 1662)), GRI, 7, .8)
     elif sc == "night":
         tit(ctx, 540, 545, "ENERO 2027", 118, AMA, q0(.1, .8)); L, C = 108, 124
         for i, d in enumerate("LMMJVSD"): nota(ctx, 168 + i * C, 650, d, 62, CEL, q0(.3 + i * .06, .2))
