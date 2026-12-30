@@ -286,7 +286,7 @@ def scene(ctx, sc, p, t, w, T):
         b = q("repartiendo", .9, -.2)
         gotas(ctx, (530, 1100), ((70, 1050, 260), (1010, 990, 260), (150, 1290, 300), (970, 1320, 300)), T, 1, b > .3)
         for i, (x, y, s, r) in enumerate(((120, 1050, .9, -.3), (945, 930, 1.05, .25), (890, 1240, .8, -.15), (330, 1570, .85, .1), (740, 1600, .95, -.2))): f = max(0, min(1, b * 1.6 - i * .14)); X, Y = arco((530, 1100), (x, y), 120, f); germ(ctx, X, Y, s, T, min(1, f * 1.5), r)
-        head(ctx, 305, 605, "NO LO", 175, CRM, q0(-.2, .3)); head(ctx, 765, 594, "LAVES", 175, ROJO2, q0(-.1, .3))
+        head(ctx, 305, 605, "NO LO", 175, CRM, 1); head(ctx, 765, 594, "LAVES", 175, ROJO2, 1)
     elif sc == "germ":
         rayos(ctx, TEAL, TEAL2, T, 540, 1080); meson(ctx, 1440, MUS, MUS2); el(ctx, 540, 1430, 430, 60); ctx.set_source_rgb(*CRM); ctx.fill_preserve(); ctx.set_source_rgb(*INK); ctx.set_line_width(12); ctx.stroke(); pollo(ctx, 510, 1270, 1.18)
         g = q("salmonela", .6, -.4)
