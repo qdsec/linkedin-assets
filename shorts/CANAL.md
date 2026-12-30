@@ -47,7 +47,7 @@ python3 shorts/pipeline/explainer_X.py NUEVO.mp4 --voice ... --audio VIDEO.mp4  
 ```
 
 ## Estilos
-Usados: calle de noche (semáforo), mapa de papel (El Niño), ventanas de noche (Nochebuena), mosaico romano (25 de diciembre), isométrico pop (tarjeta), afiche retro (pollo), despiece 3D (teléfono; motor de perspectiva en `explainer_telefono.py`), tiza en pizarra (perihelio). Por usar: maqueta en corte, luz y espacio, lámina científica, gráfico abstracto (ver estilos/estilos-visuales.png). Se pueden crear otros: sellos postales, vitral, plano técnico, recortes de revista, neón, bordado, acuarela.
+Usados: calle de noche (semáforo), mapa de papel (El Niño), ventanas de noche (Nochebuena), mosaico romano (25 de diciembre), isométrico pop (tarjeta), afiche retro (pollo), despiece 3D (teléfono; motor de perspectiva en `explainer_telefono.py`), tiza en pizarra (perihelio), luz y espacio (telescopio; rayos, resplandor y cielo calculado en `explainer_telescopio.py`). Por usar: maqueta en corte, lámina científica, gráfico abstracto (ver estilos/estilos-visuales.png). Se pueden crear otros: sellos postales, vitral, plano técnico, recortes de revista, neón, bordado, acuarela.
 
 ## Música (pipeline/music.py)
 Se compone aquí y se toca con el banco FluidR3 (licencia MIT), así que no hay reclamos de derechos.
