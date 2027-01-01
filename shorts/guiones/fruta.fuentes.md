@@ -1,0 +1,15 @@
+# Fuentes: ¿Cómo una flor se convierte en fruta? (validado el 1 ene 2027)
+Los frutos se explican en sentido botánico: el fruto es lo que nace del ovario. En la cocina, la manzana y la fresa siguen siendo frutas.
+
+| Dato del guion | Fuente | Enlace |
+| --- | --- | --- |
+| La manzana conserva abajo restos secos de la flor (sépalos, estambres y estilo) | Universidad de California (UC ANR), dos páginas; The Botanist in the Kitchen | https://ucanr.edu/node/133905 · https://ucanr.edu/node/133918 · https://botanistinthekitchen.blog/2014/11/24/apples-the-ultimate-everyday-accessory/ |
+| La abeja lleva polen de un manzano a otro; la mayoría necesita polen de otro árbol | Universidad Estatal de Washington; BeeAware (Australia) | https://askdruniverse.wsu.edu/2026/03/26/apple-trees-produce-apples-others/ · https://beeaware.org.au/?p=749 |
+| Al grano de polen le crece un tubo que baja por el estilo hasta el óvulo | Universidad de Florida Central (texto de biología); SARE; Universidad Estatal de Washington | https://pressbooks.online.ucf.edu/bsc2011c/chapter/32-2-pollination-and-fertilization/ · https://sare.org/publications/managing-alternative-pollinators/chapter-four-pollination-botany/flower-reproduction |
+| El óvulo fecundado forma la semilla | Universidad de Florida Central; Universidad Estatal de Washington | los anteriores |
+| Lo que se come de la manzana es sobre todo la base de la flor (hipanto), que crece después de la fecundación; el ovario queda en el corazón | UC ANR; Universidad Estatal de Washington; The Botanist in the Kitchen (precisa que parte del ovario también es carnosa) | https://ucanr.edu/node/133905 · https://askdruniverse.wsu.edu/2026/03/26/apple-trees-produce-apples-others/ |
+| Lo rojo de la fresa es el receptáculo; los frutos son los puntitos (aquenios) | Universidad de Illinois; Universidad Estatal de Carolina del Norte; Live Science (botánico de la Universidad Estatal de Oregón) | https://life.illinois.edu/help/digitalflowers/Fruits/50.htm · https://news.ncsu.edu/2016/05/strawberry-seeds-2016 |
+| Una fresa mediana tiene unos 200 | Live Science; Wikipedia (Accessory fruit) | https://www.livescience.com/planet-earth/plants/why-do-strawberries-have-seeds-on-the-outside · https://en.wikipedia.org/wiki/Accessory_fruit |
+| Con mala polinización la manzana sale torcida: el lado con menos semillas crece menos (también puede deberse a insectos) | Extension.org (apples); Universidad de Kentucky; BeeAware | https://apples.extension.org/what-causes-mis-shaped-apple-fruit/ · https://fruitscout.mgcafe.uky.edu/poor-pollination-apple |
+| La fruta inmadura es verde y dura para que no la coman antes de tiempo; al madurar cambia de color y se endulza | The Conversation (Paul Holford, Universidad de Western Sydney) ; Indiana Public Media | https://theconversation.com/curious-kids-what-happens-when-fruit-gets-ripe-110797 · https://indianapublicmedia.org/amomentofscience/attract-and-repel-how-fruit-uses-ripeness-to-germinate.php |
+| El animal come la pulpa y dispersa las semillas | The Conversation; Indiana Public Media; Universidad de Florida Central | los anteriores |
