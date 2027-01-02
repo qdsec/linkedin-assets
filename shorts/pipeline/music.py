@@ -57,14 +57,20 @@ MOODS = {
     (1, 3, 45, "stab", 1, 60, 92, [(1, 0, .2), (2.5, 0, .2)]), (1, 3, 108, "mel", 2, 66, 82, [[(0, 4, .5), (.75, 5, .5), (1.5, 7, .5)], [(2, 4, .5), (3, 2, .5)], [(0, 5, .5), (1.5, 4, .5), (2.5, 2, .5)], [(1, 1, .5), (2, 0, .8)]]),
     (2, 3, 71, "mel", 1, 68, 40, [[], [(0, 4, .4), (.5, 5, .4), (1, 7, 1)], [], [(1.5, 5, .4), (2, 4, .4), (2.5, 2, 1)]]), (3, 3, 11, "mel", 2, 62, 74, [[(0, 7, 1), (2, 4, 1)], [(0, 5, 1.5)], [(0, 7, 1), (2, 8, 1)], [(0, 4, 2)]]),
     (0, 3, 0, "perc", 0, 0, 64, [(0, 76, 50), (1.5, 77, 44), (3, 76, 40)]), (1, 3, 0, "perc", 0, 0, 64, [(i * .5, 70, 36 + 14 * (i % 2)) for i in range(8)]), (2, 3, 0, "perc", 0, 0, 64, [(0, 36, 78), (2.5, 36, 64), (1, 37, 52), (3, 37, 56)]), (3, 3, 0, "perc", 0, 0, 64, [(.5, 64, 58), (1, 63, 52), (2.5, 64, 60), (3.5, 63, 54)])]),
+ "cuerdas": dict(bpm=116, beats=4, key=52, scale="min", prog=[0, 6, 5, 4, 0, 3, 5, 4], fix={4: "maj"}, layers=[      # guitarra de nailon, contrabajo, cajón y palmas
+    (0, 3, 24, "arp", 0, 80, 42, [0, 2, 3, 4, 3, 2, 3, 2]), (0, 3, 32, "bass", -1, 88, 64, [(0, 0, 1.1), (1.5, 2, .4), (2.5, 0, .9)]),
+    (1, 3, 25, "stab", 1, 50, 92, [(1, 0, .25), (1.5, 0, .2), (3, 0, .25), (3.5, 0, .2)]), (1, 3, 24, "mel", 1, 76, 82, [[(0, 4, .5), (.5, 5, .5), (1, 4, .5), (1.5, 2, 1)], [(2, 2, .5), (2.5, 4, 1)], [(0, 7, .5), (.5, 5, .5), (1, 4, 1)], [(1.5, 2, .5), (2, 1, .5), (2.5, 0, 1)]]),
+    (3, 3, 21, "mel", 1, 52, 46, [[(0, 4, 2)], [(0, 2, 2)], [(0, 4, 1), (1, 7, 2)], [(0, 4, 3)]]),
+    (1, 3, 0, "perc", 0, 0, 64, [(i * .5, 70, 34 + 14 * (i % 2)) for i in range(8)]), (1, 3, 0, "perc", 0, 0, 64, [(0, 36, 80), (1.5, 37, 50), (2.5, 36, 66), (3, 37, 58)]), (3, 3, 0, "perc", 0, 0, 64, [(1, 39, 56), (2, 39, 46), (3, 39, 60), (3.5, 39, 50)])]),
 }
 
 
-def score(mood, scenes, dur, wav, energy=None, hits=(), seed=0, tail=1.5):
+def score(mood, scenes, dur, wav, energy=None, hits=(), seed=0, tail=1.5, notes=()):
+    """notes = [(segundo, nota MIDI, duración, instrumento GM, fuerza)]: sonidos de ejemplo que se tocan solos; la música calla un momento."""
     M = MOODS[mood]; rnd = random.Random(seed); energy = energy or {}; sc = SCALES[M["scale"]]; beat = 60 / M["bpm"]; bar = beat * M["beats"]; end = dur - tail
     deg = lambda root, d: M["key"] + 12 * ((root + d) // 7) + sc[(root + d) % 7]
     ev = []; en_at = lambda t: next((energy.get(n, 1) for n, a, b in scenes if a - .15 <= t < b - .15), energy.get(scenes[-1][0], 1))
-    quiet = lambda t: any(h - .42 <= t < h - .02 for h in hits)              # respiro justo antes de cada golpe
+    quiet = lambda t: any(h - .42 <= t < h - .02 for h in hits) or any(a - .2 <= t < a + min(d, 1.3) for a, _, d, _, _ in notes)              # respiro justo antes de cada golpe
     def add(ch, note, vel, t, d):
         if t < end and not quiet(t): ev.append((max(0, t + rnd.uniform(-.006, .006)), min(end + .1, t + d), ch, int(note), int(max(1, min(120, vel + rnd.randint(-6, 6))))))
     chans = {}; ch = 0
@@ -98,9 +104,11 @@ def score(mood, scenes, dur, wav, energy=None, hits=(), seed=0, tail=1.5):
                     if on(t0 + p * beat): add(9, n, v, t0 + p * beat, .2)
         if b % 4 == 3 and en_at(t0) >= 2: [add(9, 43 - k, 58 + 9 * k, t0 + bar - beat + k * beat / 3, .2) for k in range(3)]       # remate
     for h in hits: ev += [(h, h + 1.2, 9, 41, 92), (h, h + 1.6, 9, 49, 46)] + [(h, h + 1.0, chans[0], M["key"] + x, 84) for x in (0, 7, 12)]
+    ev += [(a, a + d, 15, n, v) for a, n, d, _, v in notes]
     root = M["key"]; third = sc[2]; ev += [(end, dur, chans[0], root + x, 88) for x in (0, 7, 12, 12 + third, 19)] + [(end, dur, 9, 49, 48)]
     mid = mido.MidiFile(ticks_per_beat=1000); tr = mido.MidiTrack(); mid.tracks.append(tr); tr.append(mido.MetaMessage("set_tempo", tempo=1000000, time=0))
     msgs = [(0, mido.Message("control_change", channel=9, control=7, value=88))]
+    if notes: msgs += [(0, mido.Message("program_change", channel=15, program=notes[0][3])), (0, mido.Message("control_change", channel=15, control=7, value=127))]
     for i, L in enumerate(M["layers"]):
         if chans[i] != 9: msgs += [(0, mido.Message("program_change", channel=chans[i], program=L[2])), (0, mido.Message("control_change", channel=chans[i], control=10, value=L[6])), (0, mido.Message("control_change", channel=chans[i], control=91, value=52))]
     for a, z, c, n, v in ev: msgs += [(a, mido.Message("note_on", channel=c, note=n, velocity=v)), (max(z, a + .05), mido.Message("note_off", channel=c, note=n, velocity=0))]

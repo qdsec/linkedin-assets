@@ -47,7 +47,7 @@ python3 shorts/pipeline/explainer_X.py NUEVO.mp4 --voice ... --audio VIDEO.mp4  
 ```
 
 ## Estilos
-Usados: calle de noche (semáforo), mapa de papel (El Niño), ventanas de noche (Nochebuena), mosaico romano (25 de diciembre), isométrico pop (tarjeta), afiche retro (pollo), despiece 3D (teléfono; motor de perspectiva en `explainer_telefono.py`), tiza en pizarra (perihelio), luz y espacio (telescopio; rayos, resplandor y cielo calculado en `explainer_telescopio.py`), maqueta en corte (inodoro; geometría con shapely, agua por etapas y letras en relieve en `explainer_inodoro.py`), lámina científica (fruta; tinta, acuarela y rótulos con línea guía en `explainer_fruta.py`), neón (voz grabada; tubos que iluminan una pared de ladrillo y letras nítidas por encima en `explainer_voz-grabada.py`). Por usar: gráfico abstracto (ver estilos/estilos-visuales.png). Se pueden crear otros: sellos postales, vitral, plano técnico, recortes de revista, bordado.
+Usados: calle de noche (semáforo), mapa de papel (El Niño), ventanas de noche (Nochebuena), mosaico romano (25 de diciembre), isométrico pop (tarjeta), afiche retro (pollo), despiece 3D (teléfono; motor de perspectiva en `explainer_telefono.py`), tiza en pizarra (perihelio), luz y espacio (telescopio; rayos, resplandor y cielo calculado en `explainer_telescopio.py`), maqueta en corte (inodoro; geometría con shapely, agua por etapas y letras en relieve en `explainer_inodoro.py`), lámina científica (fruta; tinta, acuarela y rótulos con línea guía en `explainer_fruta.py`), neón (voz grabada; tubos que iluminan una pared de ladrillo y letras nítidas por encima en `explainer_voz-grabada.py`), gráfico abstracto (guitarra; colores planos, círculos y una guitarra dibujada con medidas reales en `explainer_guitarra.py`). Se pueden crear otros: sellos postales, vitral, plano técnico, recortes de revista, bordado.
 
 ## Música (pipeline/music.py)
 Se compone aquí y se toca con el banco FluidR3 (licencia MIT), así que no hay reclamos de derechos.
@@ -64,7 +64,10 @@ Se compone aquí y se toca con el banco FluidR3 (licencia MIT), así que no hay 
 | vals | astronomía, relojes, cosas que giran |
 | gotas | agua, baño, cañerías, curiosidades de la casa |
 | neon | sonido, noche, tecnología cercana |
+| cuerdas | guitarra, música, cultura popular |
 | villancico | Navidad |
+
+`N.NOTES` toca notas de ejemplo (por ejemplo, una cuerda y su octava) y la música calla un momento.
 
 Se pueden agregar ánimos a `MOODS`; no se usa la misma combinación de ánimo y tempo dos videos seguidos. Energía 0 para momentos íntimos o serios, 3 para la revelación. Nada de colchones lentos y melancólicos de fondo.
 

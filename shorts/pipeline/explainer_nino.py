@@ -23,6 +23,7 @@ PI2 = 2 * math.pi
 MUSIC_SEED = 23; MOOD = "intriga"
 ENERGY = dict(hook=2, normal=1, cold=0, nino=2, temp=3, evap=2, dique=3, drought=1, until=1, advice=0, cta=1)
 HITS = [("temp", "seis"), ("dique", "efecto")]    # (escena, palabra): golpe musical
+NOTES = []      # (escena, palabra, desfase, nota MIDI, duración, instrumento GM, fuerza): notas de ejemplo
 POST = None; OVER = None; BRAND_ON = True
 
 
@@ -400,7 +401,7 @@ def main():
             raise KeyError((sc, k, ws))
         return w
     F = {sc: finder(sc) for sc in SC}
-    v = voice / np.abs(voice).max() * .95; mv.write_wav(f"{tmp}/voice.wav", v); mus.score(MOOD, [tuple(x) for x in tl], dur, f"{tmp}/music.wav", ENERGY, [next(x[1] for x in tl if x[0] == a) + F[a](b) for a, b in HITS], MUSIC_SEED)
+    v = voice / np.abs(voice).max() * .95; mv.write_wav(f"{tmp}/voice.wav", v); mus.score(MOOD, [tuple(x) for x in tl], dur, f"{tmp}/music.wav", ENERGY, [next(x[1] for x in tl if x[0] == a) + F[a](b) for a, b in HITS], MUSIC_SEED, notes=[(next(x[1] for x in tl if x[0] == a) + (F[a](b) if b else 0) + o, *r) for a, b, o, *r in NOTES])
     # lluvia suave en las escenas de lluvia
     rng = np.random.default_rng(5); n = len(voice); r = rng.normal(0, 1, n).astype(np.float32); env = np.zeros(n, np.float32)
     for sc, s, e in (tl if "evap" in SC else []):
